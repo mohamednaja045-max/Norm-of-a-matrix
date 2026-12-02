@@ -14,6 +14,11 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 # Developed By: 26018381
 ```
 # 1-Norm of a Matrix
+```
+Developed by: Mohamed Naja.H
+RegisterNumber: 26018381
+```
+
 import ast
 
 matrix = ast.literal_eval(input())
@@ -38,6 +43,11 @@ print("{:.2f}".format(norm))
 
 
 # 2-Norm of a Matrix
+```
+Developed by: Mohamed Naja.H
+RegisterNumber: 26018381
+```
+
 import ast, math
 
 A = ast.literal_eval(input())
@@ -55,6 +65,11 @@ print(f"{r:.2f}")
 
 
 # Infinity Norm of a Matrix
+```
+Developed by: Mohamed Naja.H
+RegisterNumber: 26018381
+```
+
 import ast, math
 
 A = ast.literal_eval(input())
